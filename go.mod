@@ -1,4 +1,4 @@
-module github.com/xmidt-org/dnstxtjwt
+module github.com/rdkcentral/dnstxtjwt
 
 go 1.25.0
 
